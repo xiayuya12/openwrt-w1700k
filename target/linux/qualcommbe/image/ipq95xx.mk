@@ -27,7 +27,7 @@ define Device/askey_sbe1v1k
 	KERNEL_LOADADDR := 0x42200000
 	SOC := ipq9570
 	DEVICE_PACKAGES := f2fsck ipq-wifi-askey_sbe1v1k \
-		kmod-phy-realtek mkf2fs
+		kmod-hwmon-pwmfan kmod-phy-realtek mkf2fs rtl826x-firmware
 endef
 TARGET_DEVICES += askey_sbe1v1k
 
